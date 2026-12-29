@@ -20,7 +20,7 @@ Tasks, notes, documents, email, calendar and contacts in one app that runs on yo
 - **RAG search:** semantic retrieval over notes and documents with cited sources
 - **Prompt-injection defence:** taint tracking keeps untrusted content from triggering actions
 - **Privacy-first architecture:** Tauri + React client, Python/FastAPI core and SQLite, all running locally
-- **Production engineering:** 1,900+ automated tests, gated milestones and a full audit trail
+- **Production engineering:** 4,000+ automated tests, gated milestones and a full audit trail
 
 ## Screens
 
@@ -53,7 +53,7 @@ Packaging        PyInstaller + Tauri bundle → .deb and AppImage for Ubuntu
 
 - **Your data stays on your machine.** The cloud is used only for the language model, and only when needed. With "local only" on, nothing leaves the PC.
 - **Safe by design.** Email, notes and web text are treated as untrusted, so a prompt-injection attempt can't make the assistant act without your approval. Keys live only in the system keyring, and every tool call is logged with one-click undo.
-- **Built like a production system.** Specification and threat model first, then 28+ gated milestones, 35+ architecture decision records and 1,900+ automated tests.
+- **Built like a production system.** Specification and threat model first, then 28+ gated milestones, 65+ architecture decision records and 4,000+ automated tests.
 
 ## About
 
