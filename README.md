@@ -3,12 +3,12 @@
 **A local-first, voice-capable AI desktop assistant for Linux.**
 Tasks, notes, documents, email, calendar and contacts in one app that runs on your own computer, with an assistant that shows, asks before and can undo every action it takes.
 
-[**Read the full case study →**](https://yurihtal.github.io/echo/) &nbsp;·&nbsp; [Portfolio](https://yurihtal.github.io/) &nbsp;·&nbsp; [Book a live demo](https://calendly.com/yurihlebanja/quickchat)
+[**Read the full case study →**](https://yurihtal.github.io/echo/) &nbsp;·&nbsp; [Portfolio](https://yurihtal.github.io/tech/) &nbsp;·&nbsp; [Book a live demo](https://calendly.com/yurihlebanja/quickchat)
 
 ![ECHO dashboard with task counts, project progress, habits and the deal pipeline](screenshots/cover.jpg)
 
 > The source code is private. This repository shows what ECHO looks like and how it is built.
-> All screenshots use sample data for a fictional machine shop.
+> All screenshots use made-up data for a fictional IT services team.
 
 ---
 
@@ -32,9 +32,9 @@ Tasks, notes, documents, email, calendar and contacts in one app that runs on yo
 | **Pipeline** | **Contacts** |
 | ![Deal pipeline by stage](screenshots/pipeline.jpg) | ![Contacts with last contact and follow-up dates](screenshots/contacts.jpg) |
 | **Contact timeline** | **Notes** |
-| ![A contact's page with logged calls, meetings and deals](screenshots/contact-detail.jpg) | ![A Markdown setup note for a machining job](screenshots/notes.jpg) |
+| ![A contact's page with logged calls, meetings and deals](screenshots/contact-detail.jpg) | ![A Markdown restore test runbook](screenshots/notes.jpg) |
 | **Tables** | **Mail** |
-| ![Inventory table with Excel and CSV export](screenshots/tables.jpg) | ![Inbox with an email open and Create task button](screenshots/mail.jpg) |
+| ![Server inventory table with Excel and CSV export](screenshots/tables.jpg) | ![Inbox with an email open and Create task button](screenshots/mail.jpg) |
 | **Activity (audit trail)** | **Settings** |
 | ![Audit trail of every change with an Undo button](screenshots/activity.jpg) | ![Monthly AI budget and privacy settings](screenshots/settings.jpg) |
 
@@ -53,12 +53,12 @@ Packaging        PyInstaller + Tauri bundle → .deb and AppImage for Ubuntu
 
 - **Your data stays on your machine.** The cloud is used only for the language model, and only when needed. With "local only" on, nothing leaves the PC.
 - **Safe by design.** Email, notes and web text are treated as untrusted, so a prompt-injection attempt can't make the assistant act without your approval. Keys live only in the system keyring, and every tool call is logged with one-click undo.
-- **Built like a production system.** Specification and threat model first, then 28+ gated milestones, 65+ architecture decision records and 4,000+ automated tests.
+- **Built like a production system.** Specification and threat model first, then 30+ gated milestones, 68 architecture decision records and 4,000+ automated tests.
 
 ## About
 
-Built by **Yuri Hlebanja**: CNC programmer and CAD/CAM designer building AI software for manufacturing and small business.
+Built by **Yuri Hlebanja**, Toronto. Systems Administrator / DevOps.
 
-- Portfolio: [yurihtal.github.io](https://yurihtal.github.io/)
+- Portfolio: [yurihtal.github.io/tech](https://yurihtal.github.io/tech/)
 - ECHO case study: [yurihtal.github.io/echo](https://yurihtal.github.io/echo/)
 - Book a live demo: [calendly.com/yurihlebanja/quickchat](https://calendly.com/yurihlebanja/quickchat)
